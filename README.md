@@ -4,6 +4,8 @@ This example demonstrates integrating [React Server Components](https://react.de
 
 The goal is to show how RSC's server-rendered, streaming component model can power rich UI experiences within MCP tool results.
 
+Note: This example requires `allow-forms` for server actions to work properly. This isn't widely supported but there's an unreleased version of `MCPJam/inspector` that works (https://github.com/MCPJam/inspector/pull/1145).
+
 ## Quick Start
 
 ```sh
